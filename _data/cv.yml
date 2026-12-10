@@ -23,7 +23,7 @@ cv:
         end_date: 2027-08
         highlights:
           - "French Government Scholarship (BGF)"
-          - "Fall courses: Robotics · Convex Optimization · Probabilistic Graphical Models & Deep Generative Models · Optimal Transport for ML · Foundations of LLMs"
+          - "Fall courses: Object Recognition & Computer Vision · Robotics · Convex Optimization · Probabilistic Graphical Models & Deep Generative Models · Optimal Transport for ML · Foundations of LLMs"
 
       - institution: University of Belgrade, School of Electrical Engineering
         location: Belgrade, Serbia
@@ -38,6 +38,14 @@ cv:
           - "Selected courses: Robotics & Automation · Autonomous Mobile Robots · Control Systems 1 & 2 · System Modeling & Identification · Stochastic Systems & Estimation · Neural Networks"
 
     Experience:
+      - company: MVA, ENS Paris-Saclay
+        position: "Research project: RL post-training of a VLA with a learned reward model (in progress)"
+        location: Paris region, France
+        start_date: 2026-10
+        end_date: present
+        highlights:
+          - "Steering a frozen π0 in its noise space (DSRL) vs. advantage-conditioned LoRA fine-tuning (RECAP-style) in LIBERO, with Robometer rewards vs. ground-truth success to measure reward hacking."
+
       - company: ETF Robotics Laboratory, University of Belgrade
         position: "Research project: robotic table tennis, ball interception (in progress)"
         location: Belgrade, Serbia
@@ -70,6 +78,12 @@ cv:
         start_date: 2025-11
         end_date: 2026-07
 
+      - company: ELLIS UnConference 2026 (NeurIPS satellite event)
+        position: Volunteer
+        location: Paris, France
+        start_date: 2026-12
+        end_date: 2026-12
+
     Publications:
       - title: Creating a virtual environment to bridge the gap between simulation and reality in robot assembly tasks
         authors:
@@ -88,6 +102,10 @@ cv:
         date: 2026-09
         awarder: Government of France
         summary: For the M2 MVA at ENS Paris-Saclay.
+
+      - title: Dositeja Scholarship
+        date: 2026
+        awarder: Fund for Young Talents of the Republic of Serbia
 
       - title: 3rd Place, Play With IT Agri-Bot Hackathon (team lead)
         date: 2026-06
