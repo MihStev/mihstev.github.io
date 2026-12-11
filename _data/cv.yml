@@ -46,6 +46,15 @@ cv:
         highlights:
           - "Steering a frozen π0 in its noise space (DSRL) vs. advantage-conditioned LoRA fine-tuning (RECAP-style) in LIBERO, with Robometer rewards vs. ground-truth success to measure reward hacking."
 
+      - company: MVA, ENS Paris-Saclay (Robotics course, team of two)
+        position: "DeepMimic reimplementation"
+        location: Paris region, France
+        url: https://github.com/MihStev/DeepMimic-repro
+        start_date: 2026-10
+        end_date: present
+        highlights:
+          - "Own MuJoCo/PyTorch PPO with reference state initialization and early termination; the humanoid learns a mocap backflip (99.6% successful flips, normalized return 0.76 vs. 0.73 reported in the paper)."
+
       - company: ETF Robotics Laboratory, University of Belgrade
         position: "Research project: robotic table tennis, ball interception (in progress)"
         location: Belgrade, Serbia
